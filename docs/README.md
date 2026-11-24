@@ -268,6 +268,26 @@ features:
     details: 安全开发，逆向分析
     link: /program/program/rust
 
+  - title: 人生黑客
+    icon: news
+    details: 人生黑客
+    link: https://all.deelmind.com.cn
+
+  - title: 金融黑客
+    icon: news
+    details: 金融黑客
+    link: /pay/one2one
+
+  - title: WEB3黑客
+    icon: news
+    details: WEB3黑客
+    link: /pay/one2one
+
+  - title: 照顾好自己
+    icon: news
+    details: 照顾好自己
+    link: https://deelmind.com/
+
 copyright: false
 footer: Copyright © 2023 <a href="https://deelmind.com" target="_blank">極客方舟</a>
 ---
