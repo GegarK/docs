@@ -2377,3 +2377,100 @@ export default {
 }
 
 </style>
+
+<style>
+#main-description {
+  --destiny: #00d995;
+
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: 0;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 2;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 第一层：原则 */
+#main-description::before {
+  content: "懂進攻，知防守；先正向，後逆向";
+
+  display: block;
+  color: #aab5ae;
+
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 2;
+}
+
+/* 第二层：能力 + 第三层：身份与人生 */
+#main-description::after {
+  content: "精量化，善交易\A黑客 · 金融黑客 · 人生黑客 · 照顧好自己";
+
+  display: block;
+  white-space: pre-wrap;
+
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  line-height: 2;
+
+  background: linear-gradient(
+    110deg,
+    #c5d8cd 0%,
+    #00d995 45%,
+    #a8e8c8 70%,
+    #00d995 100%
+  );
+
+  background-size: 200% 100%;
+  background-position: 0% 50%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: destiny-text-flow 8s ease-in-out infinite;
+}
+
+/* 缓慢流动的命运之光 */
+@keyframes destiny-text-flow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* 手机适配：字号不变，允许自然换行 */
+@media (max-width: 600px) {
+  #main-description {
+    margin: 28px 0;
+    letter-spacing: 0.02em;
+  }
+
+  #main-description::before,
+  #main-description::after {
+    font-size: 20px;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+  }
+}
+
+/* 减少动态效果 */
+@media (prefers-reduced-motion: reduce) {
+  #main-description::after {
+    animation: none;
+  }
+}
+</style>
