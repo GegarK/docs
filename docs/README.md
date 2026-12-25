@@ -19,8 +19,8 @@ actions:
     link: https://deelmind.org
     type: primary
 
-  - text: AlphaFinHack
-    link: https://alpha.deelmind.com
+  - text: HackFI
+    link: https://hackfi.deelmind.com
     type: primary
 
   - text: 新手【免费】网络安全【视频教程】学习👇路线👇
